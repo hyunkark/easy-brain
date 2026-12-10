@@ -6,15 +6,15 @@ export default function Community() {
     <>
       <div className="mb-80 w-full">
         <h3 className="text-body-l md:text-title-s text-primary mb-24 font-bold">자주 묻는 질문</h3>
-        <Link
-          href="/faq/not-covered"
-          className="text-body-m md:text-body-l flex h-64 items-center border-y font-semibold md:h-80"
-        >
-          비급여 항목
-        </Link>
       </div>
       <div className="mb-80 w-full">
         <h3 className="text-body-l md:text-title-s text-primary mb-24 font-bold">공지사항</h3>
+        <Link
+          href="/community/not-covered"
+          className="text-body-m md:text-body-l flex h-64 items-center border-t font-semibold md:h-80"
+        >
+          비급여 항목
+        </Link>
         {posts.map((item, index) => (
           <Link
             key={item.href}
