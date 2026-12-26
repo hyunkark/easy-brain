@@ -63,6 +63,13 @@ export default function BlogPage() {
               <div className={cellColumnStyle}>{renderCell(['50,000원', '50,000원'])}</div>
             </div>
           </section>
+          <section className={tableWrapperStyle}>
+            <div className={thStyle}>비급여 항목</div>
+            <div className={itemsWrapperStyle}>
+              <div className={cellColumnStyle}>{renderCell(['데이비고 5mg(1정)', '데이비고 10mg(1정)'])}</div>
+              <div className={cellColumnStyle}>{renderCell(['2,500원', '5,000원'])}</div>
+            </div>
+          </section>
         </>
       }
     />
